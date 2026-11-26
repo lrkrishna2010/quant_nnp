@@ -28,7 +28,7 @@ WINDOW       = 24
 OUT_PATH     = os.path.join(os.path.dirname(os.path.abspath(__file__)), "master.csv")
 
 FRED_BASE = "https://api.stlouisfed.org/fred/series/observations"
-FRED_API_KEY = "9e0a85d2b88f4394e1150540b996c402"   # placeholder – see note below
+
 
 
 # ── 1. Market prices (Yahoo Finance) ─────────────────────────────────────────
